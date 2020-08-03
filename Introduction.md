@@ -19,3 +19,5 @@ foxety0f
 * Column separator on default - ; , may be change
 * Row separator on default - " , may be change
 * Generating lotrace-file into target directory
+
+Publishing by APACHE License 2.0
