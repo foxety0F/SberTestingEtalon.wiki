@@ -1,7 +1,7 @@
 # Sber Testing - Prepare Etalons
 
 Author of this application :
-foxety0f
+* foxety0f
 
 ## Releases
 ### Version 0.1
