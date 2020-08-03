@@ -20,4 +20,4 @@ Author of this application :
 * Row separator on default - " , may be change
 * Generating lotrace-file into target directory
 
-Publishing by APACHE License 2.0
+Publishing by Apache License 2.0
